@@ -18,8 +18,8 @@ TaskFlow is a simple task management web app. Users can create an account, log i
 - Backend: Node.js + Express
 
 ## Live Links
-- Frontend: coming soon
-- Backend: coming soon
+- Frontend: https://taskflow-xxxx.vercel.app
+- Backend: https://taskflow-backend-vujs.onrender.com
 
 ## How to Run Locally
 
