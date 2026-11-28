@@ -188,3 +188,20 @@ div:has(> form:not(.add)) form {
   max-width: none;
   width: 100%;
 }
+/* ===== New unique features ===== */
+.greeting { font-size: 15px; opacity: 0.9; margin-top: 4px; }
+.top-actions { display: flex; gap: 10px; }
+.export-btn { background: #2ec4b6; color: #fff; }
+.mic-btn {
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 18px;
+  padding: 10px 14px;
+}
+.mic-btn.listening { background: #ff4d6d; animation: pulse 1s infinite; }
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(255, 77, 109, 0.7); }
+  70% { box-shadow: 0 0 0 12px rgba(255, 77, 109, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 77, 109, 0); }
+}
+.smart-hint { width: 100%; font-size: 13px; opacity: 0.95; }
