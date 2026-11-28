@@ -1,0 +1,39 @@
+# TaskFlow
+
+TaskFlow is a simple task management web app. Users can create an account, log in, and manage their daily tasks.
+
+## Features
+- User registration and login
+- Personalized dashboard with user's name
+- Add tasks with title, description, priority and due date
+- Priority levels: Low, Medium, High
+- Mark tasks as done
+- Delete tasks
+- Search tasks by title
+- Filter tasks: All, Pending, Done
+- Logout
+
+## Tech Stack
+- Frontend: React + Vite
+- Backend: Node.js + Express
+
+## Live Links
+- Frontend: coming soon
+- Backend: coming soon
+
+## How to Run Locally
+
+### 1. Backend
+cd backend
+npm install
+npm start
+
+Create a .env file inside the backend folder with your own values.
+
+### 2. Frontend
+cd frontend
+npm install
+npm run dev
+
+## Author
+Ritesh

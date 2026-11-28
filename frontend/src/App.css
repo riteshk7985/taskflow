@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; background: #f2f4f8; margin: 0; }
+.auth-box { max-width: 340px; margin: 80px auto; background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 2px 8px #0002; }
+.auth-box input, .add input, .add select { display: block; width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box; }
+button { padding: 8px 14px; margin: 2px; cursor: pointer; border: none; border-radius: 4px; background: #3b6cf6; color: #fff; }
+.error { color: red; }
+.dash { max-width: 700px; margin: 20px auto; padding: 0 12px; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.add { background: #fff; padding: 12px; border-radius: 8px; margin-bottom: 12px; }
+.filters { display: flex; gap: 6px; margin-bottom: 12px; }
+.filters input { flex: 1; padding: 8px; }
+.filters .active { background: #1a3fb0; }
+.task { display: flex; justify-content: space-between; background: #fff; padding: 10px; margin-bottom: 8px; border-radius: 8px; }
+.task.done strong { text-decoration: line-through; color: #888; }
+.tag { margin-left: 8px; padding: 2px 8px; border-radius: 10px; font-size: 12px; color: #fff; }
+.tag.Low { background: #2e9e5b; } .tag.Medium { background: #e0a100; } .tag.High { background: #d63c3c; }
