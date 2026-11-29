@@ -19,6 +19,10 @@ export default function Register() {
 
   return (
     <div className="auth-box">
+      <div className="brand">
+  <h1 className="brand-name">✨ TaskFlow</h1>
+  <p className="slogan">Plan it. Track it. Done it.</p>
+</div>
       <h2>Register</h2>
       <form onSubmit={submit}>
         <input placeholder="Name" value={form.name}

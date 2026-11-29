@@ -205,3 +205,20 @@ div:has(> form:not(.add)) form {
   100% { box-shadow: 0 0 0 0 rgba(255, 77, 109, 0); }
 }
 .smart-hint { width: 100%; font-size: 13px; opacity: 0.95; }
+/* ===== Login page brand ===== */
+.brand { margin-bottom: 6px; }
+.brand-name {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #ffffff, #ffd6f5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.slogan {
+  font-size: 14px;
+  font-style: italic;
+  opacity: 0.85;
+  margin-top: 2px;
+}

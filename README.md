@@ -12,6 +12,15 @@ TaskFlow is a simple task management web app. Users can create an account, log i
 - Search tasks by title
 - Filter tasks: All, Pending, Done
 - Logout
+- Glassmorphism UI with animated gradient background
+- Task stats (Total / Pending / Done) with progress bar
+- Color-coded priority tags (High / Medium / Low)
+- Delete confirmation popup
+- Voice input to add tasks (Web Speech API)
+- Smart priority: important keywords like "exam" or "urgent" set priority to High automatically
+- Export tasks to Excel (CSV)
+- Confetti celebration when all tasks are done
+- Time-based greeting (Good Morning / Evening)
 
 ## Tech Stack
 - Frontend: React + Vite
